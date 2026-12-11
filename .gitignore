@@ -5,4 +5,6 @@ __pycache__/
 runs/
 *.mp4
 *.avi
+!output_demo/
+!output_demo/*.avi
 "@ | Set-Content .gitignore
